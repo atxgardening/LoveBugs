@@ -168,18 +168,18 @@ window.SITE = {
 
     // Each line is one little paper note. Add or remove as many as you like!
     notes: [
-      "The way you laugh at your own jokes before you finish them",
-      "How you hum when you think nobody's listening",
-      "Your cold feet on my warm legs (yes, really)",
-      "The way you always save me the last bite",
-      "How kind you are to everyone, even strangers",
+      "Your cute laugh",
+      "The fact that you are you and how specail that really is",
+      "When you wear my clothes",
+      "When you put ur cold hands in my crevices",
+      "The way you smile at me",
       "Your sleepy morning voice",
-      "That you believe in me, always",
+      "When you cheer me on and call me a good boy",
       "How you make the ordinary days feel special",
-      "The little crinkle by your eyes when you smile",
-      "Your terrible dancing. I love it so much.",
-      "How safe I feel when you're next to me",
-      "Simply that it's you"
+      "Your day dreaming. Your eyes darting everywhere while you smile",
+      "When you get all excited",
+      "How you send me a good morning selfie in your cute clothes",
+      "The way you twirl your hair in your fingers"
     ]
   },
 
