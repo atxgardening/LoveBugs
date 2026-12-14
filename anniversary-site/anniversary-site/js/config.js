@@ -114,15 +114,15 @@ window.SITE = {
         src: "images/goodassmeal.jpg",
         title: "Sunday morning Breakfast",
         where: "Our kitchen",
-        when: "A very lazy weekend",
+        when: "A very lazy weekend 2024",
         why: "Pancakes, music and bare feet on the floor. This is what home feels like to me."
       },
       {
         src: "images/werk_together.jpg",
         title: "Work Trip",
-        where: "Our first trip together",
+        where: "You finally got that work pic",
         when: "2026",
-        why: "You finally got that work pic"
+        why: "You begged me over and over again"
       },
       {
         src: "images/reunited pic.jpg",
