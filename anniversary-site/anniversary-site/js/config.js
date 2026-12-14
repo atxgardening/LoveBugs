@@ -22,15 +22,15 @@ window.SITE = {
 
   /* ---------- 1. NAMES & DATE ---------------------------------------- */
 
-  siteTitle: "For My Favorite Person",   // the text on the browser tab
+  siteTitle: "For My Grishi Wishi",   // the text on the browser tab
 
-  yourName: "Alex",        // ← YOUR name
-  partnerName: "Sam",      // ← THEIR name
+  yourName: "Chibby",        // ← YOUR name
+  partnerName: "Grishi",      // ← THEIR name
 
   // The day your story began (or your wedding / anniversary day).
   // Format: "YYYY-MM-DD". It's used to show the date and to count how long
   // you've been together – the counter updates by itself every day!
-  anniversaryDate: "2021-06-14",
+  anniversaryDate: "2024-07-14",
 
 
   /* ---------- 2. THE OPENING CARD ------------------------------------ */
