@@ -195,19 +195,19 @@ window.SITE = {
     envelopes: [
       {
         label: "Open when you miss me",
-        message: "Close your eyes and think of my hand in yours. I'm never as far away as it feels. I'm thinking of you right now."
+        message: "I am always here with you. In every memory, every moment, and every thought. I love you and I am always thinking about you"
       },
       {
         label: "Open when you need a smile",
-        message: "Remember the time we couldn't stop laughing in the middle of the grocery store? Yeah. That. I love you."
+        message: "Remember everytime you fart. And how I say Hey! and you just start laughing."
       },
       {
         label: "Open on a hard day",
-        message: "You are stronger than you know, and you are never, ever alone. Take a deep breath. I'm so proud of you."
+        message: "You can handle anything you put your mind to my dear!"
       },
       {
         label: "Open when you want a kiss",
-        message: "Here's one, delivered with love. 💋 Ask for the real one the next time you see me."
+        message: "💋 A lil kiss for your day"
       }
     ],
 
@@ -222,7 +222,7 @@ window.SITE = {
   // The hidden secret! It is a tiny pressed flower on the "Little Things" page.
   hidden: {
     title: "You found it! 🌸",
-    text: "Here's a coupon for one free, no-questions-asked dinner of your choice, plus a very long hug. Valid forever."
+    text: "Here's a coupon for one free kiss. Valid forever."
   },
 
 
