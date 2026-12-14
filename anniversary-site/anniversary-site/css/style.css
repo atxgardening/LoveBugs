@@ -199,7 +199,6 @@ svg.deco { display: block; pointer-events: none; }
   border-top: 1px solid rgba(110,40,50,.5); border-bottom: 1px solid rgba(110,40,50,.5);
   box-shadow: 0 3px 6px rgba(0,0,0,.25);
 }
-.bow { position: absolute; left: 50%; top: 73%; width: 9.6em; height: 5.3em; transform: translate(-50%, -32%); filter: drop-shadow(0 3px 3px rgba(0,0,0,.3)); }
 .seal {
   position: absolute; left: 50%; top: calc(73% + 1.1em);
   width: 4.1em; height: 4.1em; transform: translate(-50%, -50%) rotate(-8deg);

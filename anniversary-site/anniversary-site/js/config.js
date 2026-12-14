@@ -36,7 +36,7 @@ window.SITE = {
   /* ---------- 2. THE OPENING CARD ------------------------------------ */
 
   card: {
-    title: "To My Favorite Person",
+    title: "To My Grishi",
     subtitle: "A little something made just for you",
     openButton: "Open Me",
 
