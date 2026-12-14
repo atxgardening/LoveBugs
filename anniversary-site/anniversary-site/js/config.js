@@ -72,17 +72,16 @@ window.SITE = {
 
     // The little introduction. Add as many paragraphs as you like.
     intro: [
-      "Hello, my love. I made this little book for you, page by page, with all the things I never seem to say out loud as well as I mean them.",
-      "Inside you'll find our favourite moments, a letter, a handful of tiny reasons I adore you, and a few secrets tucked in the corners. Take your time. Turn the pages slowly."
+      "Hello, my love. I made this little book for you, page by page, with a few things I want to tell you all the time and want you to remeber",
+      "Inside you'll find our favourite moments, a letter, a handful of tiny reasons I adore you, and a few cute things tucked away here and there"
     ],
 
     // Two photos on the front page (a path to an image in the images/ folder)
     photos: [
-      { src: "images/photo-1.jpg", caption: "us, being us" },
-      { src: "images/photo-2.jpg", caption: "my favourite place" }
+      { src: "images/us.jpg", caption: "us, being us" },
+      { src: "images/hands.jpg", caption: "Our Beginning" }
     ]
   },
-
 
   /* ---------- 5. OUR MEMORIES (the photo wall) ----------------------- */
 
@@ -101,7 +100,7 @@ window.SITE = {
         src: "images/photo-1.jpg",
         title: "Our very first date",          // the handwritten caption
         where: "The little cafe on Main Street", // where we were
-        when: "June 2021",                     // when it happened
+        when: " v 2021",                     // when it happened
         why: "I was so nervous I spilled my coffee, and you laughed in that way that made me feel like it would all be okay. I think I knew right then."
       },
       {
