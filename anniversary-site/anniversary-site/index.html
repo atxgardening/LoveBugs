@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>For My Favorite Person</title> <!-- the real title is set from js/config.js -->
+  <meta name="theme-color" content="#3b2a20">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23a8585f' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E">
+
+  <!-- Handwriting + vintage fonts (free, from Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Homemade+Apple&family=IM+Fell+English:ital@0;1&family=Special+Elite&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/textures.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Little reusable drawings (flowers, hearts, bow, paper clip). Nothing to edit here. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="heart" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+      </symbol>
+
+      <symbol id="flower" viewBox="0 0 100 100">
+        <g fill="currentColor" fill-opacity=".88" stroke="rgba(90,50,40,.35)" stroke-width="1">
+          <ellipse cx="50" cy="25" rx="12" ry="21"/>
+          <ellipse cx="50" cy="25" rx="12" ry="21" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="25" rx="12" ry="21" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="25" rx="12" ry="21" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="25" rx="12" ry="21" transform="rotate(288 50 50)"/>
+        </g>
+        <circle cx="50" cy="50" r="9" fill="var(--center, #e3c46c)" stroke="rgba(90,50,40,.4)" stroke-width="1"/>
+        <circle cx="47" cy="47" r="2.5" fill="rgba(255,255,255,.5)"/>
+      </symbol>
+
+      <symbol id="sprig" viewBox="0 0 100 170">
+        <g fill="none" stroke="#7b8a6a" stroke-width="2.4" stroke-linecap="round">
+          <path d="M52 168 C48 130 56 96 46 60 C42 44 46 26 50 12"/>
+          <path d="M50 120 C34 112 24 98 20 84"/>
+          <path d="M50 96 C66 88 76 76 80 62"/>
+        </g>
+        <g fill="#9aa88a" stroke="#6f7e5f" stroke-width="1" fill-opacity=".92">
+          <ellipse cx="22" cy="78" rx="6" ry="14" transform="rotate(-18 22 78)"/>
+          <ellipse cx="80" cy="56" rx="6" ry="14" transform="rotate(18 80 56)"/>
+          <ellipse cx="38" cy="108" rx="5" ry="12" transform="rotate(-55 38 108)"/>
+          <ellipse cx="62" cy="84" rx="5" ry="12" transform="rotate(55 62 84)"/>
+          <ellipse cx="46" cy="140" rx="5" ry="12" transform="rotate(-40 46 140)"/>
+          <ellipse cx="55" cy="46" rx="5" ry="11" transform="rotate(30 55 46)"/>
+        </g>
+        <g fill="#cf9a9c" stroke="rgba(110,50,55,.4)" stroke-width="1">
+          <circle cx="50" cy="12" r="8"/>
+          <circle cx="40" cy="22" r="6"/>
+          <circle cx="60" cy="22" r="6"/>
+          <circle cx="46" cy="34" r="5"/>
+          <circle cx="58" cy="36" r="5"/>
+        </g>
+        <circle cx="50" cy="12" r="3" fill="#e3c46c"/>
+      </symbol>
+
+      <symbol id="bow" viewBox="0 0 200 110">
+        <path d="M96 56 L66 106 L90 98 L102 70Z" fill="#a8585f" stroke="#7d3b42" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M104 56 L134 106 L110 98 L98 70Z" fill="#b9666d" stroke="#7d3b42" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M100 52 C62 -4 8 2 10 40 C12 78 62 90 100 52Z" fill="#c4777e" stroke="#7d3b42" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M100 52 C138 -4 192 2 190 40 C188 78 138 90 100 52Z" fill="#c4777e" stroke="#7d3b42" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M96 52 C66 14 30 14 26 38" fill="none" stroke="#e3a3a8" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+        <path d="M104 52 C134 14 170 14 174 38" fill="none" stroke="#e3a3a8" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+        <rect x="86" y="38" width="28" height="30" rx="9" fill="#a8585f" stroke="#7d3b42" stroke-width="1.8"/>
+      </symbol>
+
+      <symbol id="clip" viewBox="0 0 36 90">
+        <path d="M12 22 V68 a8 8 0 0 0 16 0 V14 a10 10 0 0 0 -20 0 V62" fill="none" stroke="#8b8478" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 22 V68 a8 8 0 0 0 16 0 V14 a10 10 0 0 0 -20 0 V62" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" transform="translate(-.8 -.8)"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- The whole experience is built into this div by js/script.js -->
+  <div id="app"></div>
+
+  <noscript>
+    <p style="padding:2rem;color:#f1e4c8;font-family:serif;text-align:center">
+      This little scrapbook needs JavaScript to open. Please turn it on and refresh. ♥
+    </p>
+  </noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
