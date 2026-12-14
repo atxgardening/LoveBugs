@@ -97,46 +97,46 @@ window.SITE = {
     // Copy/paste a whole { ... }, block to add more photos.
     photos: [
       {
-        src: "images/photo-1.jpg",
+        src: "images/firstdate.jpg",
         title: "Our very first date",          // the handwritten caption
         where: "The little cafe on Main Street", // where we were
-        when: " v 2021",                     // when it happened
+        when: " v 2024",                     // when it happened
         why: "I was so nervous I spilled my coffee, and you laughed in that way that made me feel like it would all be okay. I think I knew right then."
       },
       {
-        src: "images/photo-2.jpg",
-        title: "Lost (but happy)",
+        src: "images/us_in_nature.jpg",
+        title: "In the mountains",
         where: "Somewhere in the mountains",
-        when: "September 2021",
-        why: "We took a wrong turn, ate gas-station snacks for dinner, and it was still one of the best days of my life."
+        when: "2026",
+        why: "You climbed up the steep ahh mountain and lost your breathe"
       },
       {
-        src: "images/photo-3.jpg",
-        title: "Sunday morning",
+        src: "images/goodassmeal.jpg.jpg",
+        title: "Sunday morning Breakfast",
         where: "Our kitchen",
         when: "A very lazy weekend",
         why: "Pancakes, music and bare feet on the floor. This is what home feels like to me."
       },
       {
-        src: "images/photo-4.jpg",
-        title: "The big adventure",
+        src: "images/werk_together.jpg",
+        title: "Work Trip",
         where: "Our first trip together",
-        when: "Summer 2022",
-        why: "You held my hand the whole flight. I'd follow you anywhere."
+        when: "2026",
+        why: "You finally got that work pic"
       },
       {
-        src: "images/photo-5.jpg",
-        title: "Dressed up",
-        where: "Your sister's wedding",
-        when: "October 2022",
-        why: "You twirled me around the dance floor and I forgot anyone else was there."
+        src: "images/reunited pic.jpg",
+        title: "Reunited! And it Feels so good!",
+        where: "Buccess in Bastrop",
+        when: "2026",
+        why: "You cried as you were parking and couldnt wait to hug me"
       },
       {
-        src: "images/photo-6.jpg",
-        title: "Just us",
-        where: "On the porch",
-        when: "Last winter",
-        why: "No plans, no filters, just you and me and a blanket. My favourite kind of day."
+        src: "images/funny.jpg",
+        title: "Aurther Meme",
+        where: "The Arthouse bathroom",
+        when: "2024",
+        why: "I was getting ready and you couldnt stop laughing."
       }
     ]
   },
