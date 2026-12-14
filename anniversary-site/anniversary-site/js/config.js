@@ -111,7 +111,7 @@ window.SITE = {
         why: "You climbed up the steep ahh mountain and lost your breathe"
       },
       {
-        src: "images/goodassmeal.jpg.jpg",
+        src: "images/goodassmeal.jpg",
         title: "Sunday morning Breakfast",
         where: "Our kitchen",
         when: "A very lazy weekend",
