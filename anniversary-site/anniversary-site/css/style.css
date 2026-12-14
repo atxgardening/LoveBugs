@@ -488,15 +488,54 @@ svg.deco { display: block; pointer-events: none; }
 .stationery .sp { position: absolute; width: 44px; height: 76px; opacity: .85; }
 .stationery .sp.tl { left: 20px; top: 20px; transform: rotate(-28deg); }
 .stationery .sp.br { right: 20px; bottom: 16px; transform: rotate(152deg); }
-.l-date { padding-right: 80px; text-align: right; font-family: var(--type); font-size: .85rem; letter-spacing: .08em; color: var(--ink-soft); margin: 0 0 24px; }
-.l-greet { font-family: var(--script); font-size: 1.45rem; margin: 0 0 14px; color: var(--ink); }
-.l-body p, .l-post, .l-closing, .l-sign {
-  font-family: var(--script); font-size: 1.04rem; line-height: 2.15; color: #3d2a20; margin: 0 0 8px;
+.l-date {
+  padding-right: 80px;
+  text-align: right;
+  font-family: var(--type);
+  font-size: .85rem;
+  letter-spacing: .08em;
+  color: var(--ink-soft);
+  margin: 0 0 24px;
 }
-.l-body { background: repeating-linear-gradient(transparent 0 calc(2.15em - 1px), rgba(122,90,68,.12) calc(2.15em - 1px) 2.15em); background-attachment: local; }
-.l-closing { margin-top: 18px; }
-.l-sign { font-size: 1.7rem; color: var(--rose-deep); margin-bottom: 2px; }
-.l-post { font-size: .92rem; color: var(--ink-soft); margin-top: 18px; }
+
+.l-greet {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.45rem;
+  margin: 0 0 14px;
+  color: var(--ink);
+}
+
+.l-body p, .l-post, .l-closing, .l-sign {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.04rem;
+  line-height: 2.15;
+  color: #3d2a20;
+  margin: 0 0 8px;
+}
+
+.l-body {
+  background: repeating-linear-gradient(
+    transparent 0 calc(2.15em - 1px),
+    rgba(122,90,68,.12) calc(2.15em - 1px) 2.15em
+  );
+  background-attachment: local;
+}
+
+.l-closing {
+  margin-top: 18px;
+}
+
+.l-sign {
+  font-size: 1.7rem;
+  color: var(--rose-deep);
+  margin-bottom: 2px;
+}
+
+.l-post {
+  font-size: .92rem;
+  color: var(--ink-soft);
+  margin-top: 18px;
+}
 .page.active .l-line { animation: ink 1s ease both; animation-delay: calc(var(--i, 0) * .45s + .3s); }
 @keyframes ink { from { opacity: 0; transform: translateY(6px); filter: blur(2px); } to { opacity: 1; } }
 .postage {

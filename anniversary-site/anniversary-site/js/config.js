@@ -146,18 +146,18 @@ window.SITE = {
 
   letter: {
     date: "",   // leave "" to use your anniversary date, or write your own e.g. "June 14th"
-    greeting: "My dearest Sam,",
+    greeting: "My  Grishi  Dearest,",
 
     // Each line in this list becomes a paragraph. Write as much as your heart wants.
     paragraphs: [
-      "I've been sitting here trying to find the right words, and the truth is there aren't any big enough. So I'll just say it plainly: you make my whole world softer.",
-      "Thank you for the quiet mornings, for the way you remember the small things, for believing in me on the days I couldn't. Thank you for being my home.",
-      "Every year with you has been my favourite year, and I can't wait to see what we'll become. Wherever we go next, I'm happy as long as it's with you."
+      "The words I always want to say but some how you always take my breathe away. Every moment we are together you take my breathe away.",
+      "My mind racing. I try to find everything I want to say to you but cant seem to grasp onto anything. Your are so beautiful. I am always lost in your gaze. Even now while looking back I find it hard to get the words across. I am so starstruck by your presence. You truly are my angel.",
+      "I am glad we can celebrate another month (29) together. Each one is so special to me. Just like each moment I can share with you. I love you my dear."
     ],
 
     closing: "Forever yours,",
-    signature: "Alex",
-    postscript: "P.S. Look closely at every page. I hid something."
+    signature: "Chibby",
+    postscript: "P.S. Look closely at every page. I hid something. Lets see if you can find it"
   },
 
 
