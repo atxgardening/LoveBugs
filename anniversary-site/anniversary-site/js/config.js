@@ -169,7 +169,7 @@ window.SITE = {
     // Each line is one little paper note. Add or remove as many as you like!
     notes: [
       "Your cute laugh",
-      "The fact that you are you and how specail that really is",
+      "The fact that you are you and how special that really is",
       "When you wear my clothes",
       "When you put ur cold hands in my crevices",
       "The way you smile at me",
